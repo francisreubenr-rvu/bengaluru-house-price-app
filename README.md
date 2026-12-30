@@ -6,6 +6,10 @@ Give this app a floor area, a bedroom count and a neighbourhood, and it estimate
 
 Made for Module 5 of a data science course: model selection, deployment and monitoring.
 
+<p align="center">
+  <img src="docs/images/estimate.webp" alt="The app estimating a two-bedroom, 1,200 square foot home in Whitefield, with the model and its test error beside the price." width="100%">
+</p>
+
 ## Run it
 
 You need Python 3.12.
